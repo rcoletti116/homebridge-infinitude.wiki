@@ -4,7 +4,8 @@ The main tip is that you need to know how the users and directories work on the 
 
 I use the following to set the right directories.
 
-`[Unit]
+```
+[Unit]
 Description=Infinitude HVAC control
 After=network-online.target
 
@@ -17,7 +18,4 @@ RestartSec=17
 
 [Install]
 WantedBy=multi-user.target
-
-
-
-`
+```
