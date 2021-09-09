@@ -1,4 +1,4 @@
-npm WARN deprecated @hapi/joi@17.1.1: Switch to 'npm install joi'
+`npm WARN deprecated @hapi/joi@17.1.1: Switch to 'npm install joi'
 npm WARN deprecated axios@0.18.1: Critical security vulnerability fixed in v0.21.1. For more information, see https://github.com/axios/axios/pull/3410
 npm WARN deprecated @hapi/address@4.1.0: Moved to 'npm install @sideway/address'
 npm WARN deprecated @hapi/formula@2.0.0: Moved to 'npm install @sideway/formula'
@@ -10,4 +10,4 @@ npm WARN deprecated fsevents@1.2.13: fsevents 1 will break on node v14+ and coul
 npm WARN deprecated left-pad@1.3.0: use String.prototype.padStart()
 npm WARN deprecated request@2.88.2: request has been deprecated, see https://github.com/request/request/issues/3142
 npm WARN deprecated request-promise-native@1.0.9: request-promise-native has been deprecated because it extends the now deprecated request package, see https://github.com/request/request/issues/3142
-npm WARN deprecated har-validator@5.1.5: this library is no longer supported
+npm WARN deprecated har-validator@5.1.5: this library is no longer supported`
